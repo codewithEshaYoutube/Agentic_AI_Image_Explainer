@@ -3,7 +3,7 @@ const moment = require('moment');
 const simpleGit = require('simple-git');
 
 const FILE_PATH = './data.json';
-const DATE = moment().subtract(1, 'd').format();
+const DATE = moment('2026-11-26T16:22:39+05:00').format();
 
 async function run() {
     const data = { date: DATE };
